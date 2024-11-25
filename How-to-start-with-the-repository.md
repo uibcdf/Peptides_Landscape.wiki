@@ -20,5 +20,5 @@ Installing packages:
 
 ```bash
 conda install mamba
-mamba install openmm jupyter nglview mdtraj tqdm networkx
+mamba install openmm jupyter nglview mdtraj tqdm networkx matplotlib
 ```
