@@ -20,5 +20,5 @@ Installing packages:
 
 ```bash
 conda install mamba
-mamba install openmm jupyter
+mamba install openmm jupyter nglview
 ```
